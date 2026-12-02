@@ -1,0 +1,86 @@
+/* ============================================================
+   CANIS CHRISTMAS QUIZ - EDIT THIS FILE
+   Open in Notepad / TextEdit, change the text inside the
+   "quotes", save, then refresh the browser.
+   Use \" if you need a quote mark inside your text.
+   ============================================================ */
+window.QUIZ = {
+
+  title: "Christmas Quiz",
+  subtitle: "Three rounds. One festive champion.",
+
+  // true = answer slides at the end of rounds 1 and 2. false = none.
+  showAnswers: true,
+
+  // ---------------- ROUND 1 ----------------
+  round1: {
+    label: "Round 1",
+    title: "General Knowledge",
+    subtitle: "Five festive questions",
+    // Use choices: [] if you don't want multiple choice.
+    questions: [
+      {
+        question: "Christmas Island is a territory of which country?",
+        choices: ["New Zealand", "Australia", "United Kingdom", "Indonesia"],
+        answer: "Australia"
+      },
+      {
+        question: "The Wise Men brought gold. What is its chemical symbol?",
+        choices: ["Go", "Ag", "Gd", "Au"],
+        answer: "Au"
+      },
+      {
+        question: "Which country gives London the Christmas tree in Trafalgar Square each year?",
+        choices: ["Norway", "Sweden", "Finland", "Germany"],
+        answer: "Norway"
+      },
+      {
+        question: "In Home Alone, which city does Kevin's family fly to for Christmas?",
+        choices: ["London", "Rome", "Paris", "New York"],
+        answer: "Paris"
+      },
+      {
+        question: "Counting every verse, how many gifts are given in total in The Twelve Days of Christmas?",
+        choices: ["78", "144", "364", "365"],
+        answer: "364"
+      }
+    ]
+  },
+
+  // ---------------- ROUND 2 (PHOTOS) ----------------
+  // Put photos in media/round2 named like this:
+  //   example-1.jpg  example-2.jpg  example-3.jpg
+  //   q1-1.jpg  q1-2.jpg  ...  q5-1.jpg  q5-2.jpg
+  // Up to 4 per slide. jpg, jpeg, png, webp and gif all work.
+  // They are found automatically and lined up side by side.
+  round2: {
+    label: "Round 2",
+    title: "Example Title",
+    subtitle: "Change this text in slides.js",
+    exampleTitle: "Example",
+    exampleText: "",
+    // Shown on its own slide right after the example photos. "" = no slide.
+    exampleAnswer: ")",
+    // answer = leave "" until you have it. In the answers section each one
+    // shows its photos again, then the answer on the next slide.
+    // Blank ones are skipped there.
+    questions: [
+      { answer: "Test" },
+      { answer: "" },
+      { answer: "" },
+      { answer: "" },
+      { answer: "" }
+    ]
+  },
+
+  // ---------------- ROUND 3 ----------------
+  round3: {
+    label: "Round 3",
+    title: "Guess the Crisp Flavour",
+    subtitle: "Pens down, taste buds ready"
+  },
+
+  // ---------------- LAST SLIDE ----------------
+  endTitle: "Merry Christmas!",
+  endText: "Thanks for playing"
+};
